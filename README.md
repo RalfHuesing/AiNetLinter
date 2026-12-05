@@ -8,6 +8,8 @@
 > - [AiNetCodeNavigator](https://github.com/RalfHuesing/AiNetCodeNavigator): semantische Code-Navigation und Codeverständnis während der Umsetzung eines Tasks.
 > - [AiNetReview](https://github.com/RalfHuesing/AiNetReview): nachgelagerte Code-Reviews und Audits als Grundlage für gezieltes Refactoring.
 >
+> **Update (05.12.2026):** Beide Nachfolger sind inzwischen ebenfalls archiviert (Begründung jeweils in deren README). Aktiv gepflegt wird in diesem Umfeld [AiNetDecompiler](https://github.com/RalfHuesing/AiNetDecompiler): ein Offline-CLI, das verwaltete .NET-DLLs/EXEs in durchsuchbare C#-Projektbäume decompiliert.
+>
 > Die folgende Dokumentation beschreibt den bisherigen Stand von AiNetLinter.
 
 ## Warum AiNetLinter eingestellt wurde
